@@ -1,0 +1,137 @@
+[
+    {
+        "id": "guide_001",
+        "title": "CPR (Adult)",
+        "iconName": "heart.fill",
+        "description": "Cardiopulmonary Resuscitation for adults.",
+        "isCritical": true,
+        "steps": [
+            {
+                "order": 1,
+                "text": "Check for responsiveness. Shake shoulders and shout 'Are you okay?'.",
+                "imageName": "cpr_check"
+            },
+            {
+                "order": 2,
+                "text": "Call emergency services (102/108) immediately.",
+                "imageName": "phone_call"
+            },
+            {
+                "order": 3,
+                "text": "Place heel of one hand on the center of the chest. Place other hand on top.",
+                "imageName": "cpr_hands"
+            },
+            {
+                "order": 4,
+                "text": "Push hard and fast. At least 2 inches deep, 100-120 compressions per minute.",
+                "imageName": "cpr_push"
+            }
+        ]
+    },
+    {
+        "id": "guide_002",
+        "title": "Choking (Adult)",
+        "iconName": "lungs.fill",
+        "description": "Heimlich maneuver for choking adults.",
+        "isCritical": true,
+        "steps": [
+            {
+                "order": 1,
+                "text": "Stand behind the person. Wrap arms around waist.",
+                "imageName": "choking_stand"
+            },
+            {
+                "order": 2,
+                "text": "Make a fist with one hand. Place it above the navel.",
+                "imageName": "choking_fist"
+            },
+            {
+                "order": 3,
+                "text": "Grab fist with other hand. Press hard into abdomen with quick upward thrust.",
+                "imageName": "choking_thrust"
+            },
+            {
+                "order": 4,
+                "text": "Repeat until object is expelled.",
+                "imageName": "choking_repeat"
+            }
+        ]
+    },
+    {
+        "id": "guide_003",
+        "title": "Severe Bleeding",
+        "iconName": "drop.fill",
+        "description": "How to stop life-threatening bleeding.",
+        "isCritical": true,
+        "steps": [
+            {
+                "order": 1,
+                "text": "Find the source of the bleeding and apply firm, direct pressure with a clean cloth.",
+                "imageName": "bleeding_pressure"
+            },
+            {
+                "order": 2,
+                "text": "If the wound is on a limb, elevate it above the level of the heart.",
+                "imageName": "bleeding_elevation"
+            },
+            {
+                "order": 3,
+                "text": "If bleeding doesn't stop, apply a tourniquet 2-3 inches above the wound (limb only).",
+                "imageName": "bleeding_tourniquet"
+            }
+        ]
+    },
+    {
+        "id": "guide_004",
+        "title": "Burns",
+        "iconName": "flame.fill",
+        "description": "First aid for thermal burns.",
+        "isCritical": false,
+        "steps": [
+            {
+                "order": 1,
+                "text": "Cool the burn under cool (not cold) running water for at least 10 minutes.",
+                "imageName": "burn_cooldown"
+            },
+            {
+                "order": 2,
+                "text": "Remove restrictive items like rings or watches before the area begins to swell.",
+                "imageName": "burn_remove"
+            },
+            {
+                "order": 3,
+                "text": "Cover the burn loosely with a sterile gauze bandage or clean cloth.",
+                "imageName": "burn_cover"
+            }
+        ]
+    },
+    {
+        "id": "guide_005",
+        "title": "Stroke (FAST)",
+        "iconName": "brain.head.profile",
+        "description": "Recognizing and responding to a stroke.",
+        "isCritical": true,
+        "steps": [
+            {
+                "order": 1,
+                "text": "Face: Ask the person to smile. Does one side of the face droop?",
+                "imageName": "stroke_face"
+            },
+            {
+                "order": 2,
+                "text": "Arms: Ask the person to raise both arms. Does one arm drift downward?",
+                "imageName": "stroke_arms"
+            },
+            {
+                "order": 3,
+                "text": "Speech: Ask the person to repeat a simple phrase. Is their speech slurred?",
+                "imageName": "stroke_speech"
+            },
+            {
+                "order": 4,
+                "text": "Time: If you see any of these signs, call emergency services immediately.",
+                "imageName": "stroke_time"
+            }
+        ]
+    }
+]

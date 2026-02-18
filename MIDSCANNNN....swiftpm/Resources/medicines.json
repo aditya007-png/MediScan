@@ -1,0 +1,38 @@
+[
+  {
+    "id": "med_001",
+    "name": "Paracetamol",
+    "genericName": "Acetaminophen",
+    "description": "Common pain reliever and fever reducer.",
+    "uses": ["Headache", "Fever", "Muscle Pain"],
+    "sideEffects": ["Nausea", "Liver damage (high dose)"],
+    "warnings": ["Do not exceed 4g per day", "Avoid alcohol"],
+    "dosage": "500mg every 4-6 hours",
+    "storage": "Store at room temperature",
+    "alternatives": ["med_002"]
+  },
+  {
+    "id": "med_002",
+    "name": "Ibuprofen",
+    "genericName": "Ibuprofen",
+    "description": "Nonsteroidal anti-inflammatory drug (NSAID).",
+    "uses": ["Pain relief", "Inflammation", "Fever"],
+    "sideEffects": ["Stomach upset", "Heartburn"],
+    "warnings": ["Take with food", "Avoid if pregnant (consult doctor)"],
+    "dosage": "200-400mg every 4-6 hours",
+    "storage": "Keep in a cool, dry place",
+    "alternatives": ["med_001"]
+  },
+  {
+    "id": "med_003",
+    "name": "Cetirizine",
+    "genericName": "Cetirizine Hydrochloride",
+    "description": "Antihistamine used to relieve allergy symptoms.",
+    "uses": ["Hay fever", "Hives", "Itching"],
+    "sideEffects": ["Drowsiness", "Dry mouth"],
+    "warnings": ["May cause drowsiness", "Avoid driving"],
+    "dosage": "10mg once daily",
+    "storage": "Store below 25°C",
+    "alternatives": []
+  }
+]

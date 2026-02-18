@@ -1,0 +1,2409 @@
+[
+    {
+        "id": 1,
+        "generic_name": "Paracetamol",
+        "category": "Analgesic",
+        "drug_class": "Non-opioid analgesic",
+        "primary_uses": [
+            "Fever",
+            "Mild pain"
+        ],
+        "mechanism_of_action": "Inhibits prostaglandins in CNS",
+        "adult_dose_common": "500-1000mg every 6-8 hours (max 4g/day)",
+        "common_side_effects": [
+            "Nausea"
+        ],
+        "serious_risks": [
+            "Liver toxicity in overdose"
+        ],
+        "contraindications": [
+            "Severe liver disease"
+        ],
+        "prescription_required": false,
+        "approx_price": "\u20b910-25"
+    },
+    {
+        "id": 2,
+        "generic_name": "Ibuprofen",
+        "category": "NSAID",
+        "drug_class": "COX inhibitor",
+        "primary_uses": [
+            "Pain",
+            "Inflammation"
+        ],
+        "mechanism_of_action": "Inhibits COX-1 and COX-2 enzymes",
+        "adult_dose_common": "200-400mg every 6-8 hours",
+        "common_side_effects": [
+            "Gastric irritation"
+        ],
+        "serious_risks": [
+            "GI bleeding",
+            "Kidney injury"
+        ],
+        "contraindications": [
+            "Peptic ulcer",
+            "Severe renal disease"
+        ],
+        "prescription_required": false,
+        "approx_price": "\u20b920-40"
+    },
+    {
+        "id": 3,
+        "generic_name": "Aspirin",
+        "category": "Antiplatelet",
+        "drug_class": "Salicylate",
+        "primary_uses": [
+            "Heart attack prevention",
+            "Pain"
+        ],
+        "mechanism_of_action": "Inhibits platelet aggregation",
+        "adult_dose_common": "75-150mg daily (cardiac)",
+        "common_side_effects": [
+            "Gastric irritation"
+        ],
+        "serious_risks": [
+            "Bleeding"
+        ],
+        "contraindications": [
+            "Children with viral fever"
+        ],
+        "prescription_required": false,
+        "approx_price": "\u20b915-30"
+    },
+    {
+        "id": 4,
+        "generic_name": "Diclofenac",
+        "category": "NSAID",
+        "drug_class": "Acetic acid derivative",
+        "primary_uses": [
+            "Joint pain",
+            "Arthritis"
+        ],
+        "mechanism_of_action": "COX inhibition",
+        "adult_dose_common": "50mg 2-3 times daily",
+        "common_side_effects": [
+            "Stomach pain"
+        ],
+        "serious_risks": [
+            "Ulcer",
+            "Kidney damage"
+        ],
+        "contraindications": [
+            "Peptic ulcer"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b925-50"
+    },
+    {
+        "id": 5,
+        "generic_name": "Tramadol",
+        "category": "Analgesic",
+        "drug_class": "Opioid",
+        "primary_uses": [
+            "Moderate pain"
+        ],
+        "mechanism_of_action": "Opioid receptor agonist",
+        "adult_dose_common": "50-100mg every 6 hours",
+        "common_side_effects": [
+            "Dizziness"
+        ],
+        "serious_risks": [
+            "Dependence",
+            "Respiratory depression"
+        ],
+        "contraindications": [
+            "Severe asthma"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b960-120"
+    },
+    {
+        "id": 6,
+        "generic_name": "Morphine",
+        "category": "Analgesic",
+        "drug_class": "Opioid",
+        "primary_uses": [
+            "Severe pain"
+        ],
+        "mechanism_of_action": "Opioid receptor agonist",
+        "adult_dose_common": "Individualized",
+        "common_side_effects": [
+            "Constipation"
+        ],
+        "serious_risks": [
+            "Respiratory failure"
+        ],
+        "contraindications": [
+            "Severe respiratory depression"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b980-150"
+    },
+    {
+        "id": 7,
+        "generic_name": "Amoxicillin",
+        "category": "Antibiotic",
+        "drug_class": "Penicillin",
+        "primary_uses": [
+            "Bacterial infections"
+        ],
+        "mechanism_of_action": "Inhibits bacterial cell wall synthesis",
+        "adult_dose_common": "500mg every 8 hours",
+        "common_side_effects": [
+            "Diarrhea"
+        ],
+        "serious_risks": [
+            "Allergic reaction"
+        ],
+        "contraindications": [
+            "Penicillin allergy"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b980-150"
+    },
+    {
+        "id": 8,
+        "generic_name": "Azithromycin",
+        "category": "Antibiotic",
+        "drug_class": "Macrolide",
+        "primary_uses": [
+            "Respiratory infection"
+        ],
+        "mechanism_of_action": "Inhibits protein synthesis (50S)",
+        "adult_dose_common": "500mg daily for 3 days",
+        "common_side_effects": [
+            "Nausea"
+        ],
+        "serious_risks": [
+            "QT prolongation"
+        ],
+        "contraindications": [
+            "Severe liver disease"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b970-150"
+    },
+    {
+        "id": 9,
+        "generic_name": "Ciprofloxacin",
+        "category": "Antibiotic",
+        "drug_class": "Fluoroquinolone",
+        "primary_uses": [
+            "UTI",
+            "Bacterial infection"
+        ],
+        "mechanism_of_action": "Inhibits DNA gyrase",
+        "adult_dose_common": "500mg twice daily",
+        "common_side_effects": [
+            "Nausea"
+        ],
+        "serious_risks": [
+            "Tendon rupture"
+        ],
+        "contraindications": [
+            "Pregnancy"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b960-120"
+    },
+    {
+        "id": 10,
+        "generic_name": "Doxycycline",
+        "category": "Antibiotic",
+        "drug_class": "Tetracycline",
+        "primary_uses": [
+            "Acne",
+            "Infections"
+        ],
+        "mechanism_of_action": "Inhibits protein synthesis (30S)",
+        "adult_dose_common": "100mg twice daily",
+        "common_side_effects": [
+            "Photosensitivity"
+        ],
+        "serious_risks": [
+            "Tooth discoloration in children"
+        ],
+        "contraindications": [
+            "Pregnancy",
+            "Children <8 years"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b950-120"
+    },
+    {
+        "id": 11,
+        "generic_name": "Levofloxacin",
+        "category": "Antibiotic",
+        "drug_class": "Fluoroquinolone",
+        "primary_uses": [
+            "Respiratory infections",
+            "UTI"
+        ],
+        "mechanism_of_action": "Inhibits bacterial DNA gyrase and topoisomerase IV",
+        "adult_dose_common": "500mg once daily",
+        "common_side_effects": [
+            "Nausea",
+            "Dizziness"
+        ],
+        "serious_risks": [
+            "Tendon rupture",
+            "QT prolongation"
+        ],
+        "contraindications": [
+            "Pregnancy",
+            "History of tendon disorders"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9120-250"
+    },
+    {
+        "id": 12,
+        "generic_name": "Ceftriaxone",
+        "category": "Antibiotic",
+        "drug_class": "Cephalosporin",
+        "primary_uses": [
+            "Severe bacterial infections",
+            "Meningitis",
+            "Sepsis"
+        ],
+        "mechanism_of_action": "Inhibits bacterial cell wall synthesis",
+        "adult_dose_common": "1-2g IV/IM once daily",
+        "common_side_effects": [
+            "Injection site pain",
+            "Diarrhea"
+        ],
+        "serious_risks": [
+            "Allergic reactions",
+            "Biliary sludging in neonates"
+        ],
+        "contraindications": [
+            "Cephalosporin allergy"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b940-120 per vial"
+    },
+    {
+        "id": 13,
+        "generic_name": "Cefixime",
+        "category": "Antibiotic",
+        "drug_class": "Cephalosporin",
+        "primary_uses": [
+            "UTI",
+            "Typhoid",
+            "Respiratory infections"
+        ],
+        "mechanism_of_action": "Inhibits bacterial cell wall synthesis",
+        "adult_dose_common": "200mg twice daily",
+        "common_side_effects": [
+            "Diarrhea",
+            "Nausea"
+        ],
+        "serious_risks": [
+            "Allergic reaction"
+        ],
+        "contraindications": [
+            "Cephalosporin allergy"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9100-200"
+    },
+    {
+        "id": 14,
+        "generic_name": "Metronidazole",
+        "category": "Antibiotic/Antiprotozoal",
+        "drug_class": "Nitroimidazole",
+        "primary_uses": [
+            "Anaerobic infections",
+            "Amebiasis",
+            "Giardiasis"
+        ],
+        "mechanism_of_action": "Produces free radicals that damage microbial DNA",
+        "adult_dose_common": "400mg three times daily",
+        "common_side_effects": [
+            "Metallic taste",
+            "Nausea"
+        ],
+        "serious_risks": [
+            "Peripheral neuropathy (long term)"
+        ],
+        "contraindications": [
+            "Alcohol use (disulfiram-like reaction)"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b915-40"
+    },
+    {
+        "id": 15,
+        "generic_name": "Clindamycin",
+        "category": "Antibiotic",
+        "drug_class": "Lincosamide",
+        "primary_uses": [
+            "Skin and soft tissue infections",
+            "Bone infections"
+        ],
+        "mechanism_of_action": "Inhibits bacterial protein synthesis (50S)",
+        "adult_dose_common": "300-450mg three times daily",
+        "common_side_effects": [
+            "Diarrhea"
+        ],
+        "serious_risks": [
+            "Clostridioides difficile colitis"
+        ],
+        "contraindications": [
+            "History of C. difficile associated diarrhoea"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9150-300"
+    },
+    {
+        "id": 16,
+        "generic_name": "Fluconazole",
+        "category": "Antifungal",
+        "drug_class": "Azole antifungal",
+        "primary_uses": [
+            "Vaginal candidiasis",
+            "Systemic fungal infections"
+        ],
+        "mechanism_of_action": "Inhibits fungal ergosterol synthesis",
+        "adult_dose_common": "150mg single dose (vaginal) or 100-200mg daily",
+        "common_side_effects": [
+            "Headache",
+            "Nausea"
+        ],
+        "serious_risks": [
+            "Liver toxicity"
+        ],
+        "contraindications": [
+            "Severe liver disease"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b920-50"
+    },
+    {
+        "id": 17,
+        "generic_name": "Terbinafine",
+        "category": "Antifungal",
+        "drug_class": "Allylamine",
+        "primary_uses": [
+            "Dermatophyte infections (onychomycosis)"
+        ],
+        "mechanism_of_action": "Inhibits squalene epoxidase (ergosterol synthesis)",
+        "adult_dose_common": "250mg once daily",
+        "common_side_effects": [
+            "GI upset",
+            "Headache"
+        ],
+        "serious_risks": [
+            "Liver toxicity"
+        ],
+        "contraindications": [
+            "Liver disease"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9150-350"
+    },
+    {
+        "id": 18,
+        "generic_name": "Acyclovir",
+        "category": "Antiviral",
+        "drug_class": "Nucleoside analogue",
+        "primary_uses": [
+            "Herpes simplex",
+            "Varicella zoster"
+        ],
+        "mechanism_of_action": "Inhibits viral DNA polymerase",
+        "adult_dose_common": "400mg three times daily (oral)",
+        "common_side_effects": [
+            "Nausea",
+            "Headache"
+        ],
+        "serious_risks": [
+            "Renal toxicity (high dose IV)"
+        ],
+        "contraindications": [
+            "Severe renal impairment without dose adjustment"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b980-200"
+    },
+    {
+        "id": 19,
+        "generic_name": "Oseltamivir",
+        "category": "Antiviral",
+        "drug_class": "Neuraminidase inhibitor",
+        "primary_uses": [
+            "Influenza treatment and prophylaxis"
+        ],
+        "mechanism_of_action": "Inhibits viral neuraminidase preventing viral release",
+        "adult_dose_common": "75mg twice daily for 5 days (treatment)",
+        "common_side_effects": [
+            "Nausea",
+            "Vomiting"
+        ],
+        "serious_risks": [
+            "Neuropsychiatric events (rare)"
+        ],
+        "contraindications": [
+            "Hypersensitivity"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9900-1500"
+    },
+    {
+        "id": 20,
+        "generic_name": "Metformin",
+        "category": "Antidiabetic",
+        "drug_class": "Biguanide",
+        "primary_uses": [
+            "Type 2 diabetes mellitus"
+        ],
+        "mechanism_of_action": "Reduces hepatic glucose production and improves insulin sensitivity",
+        "adult_dose_common": "500-1000mg twice daily",
+        "common_side_effects": [
+            "Diarrhea",
+            "GI upset"
+        ],
+        "serious_risks": [
+            "Lactic acidosis (rare)"
+        ],
+        "contraindications": [
+            "Severe renal impairment",
+            "Acidosis"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b915-40"
+    },
+    {
+        "id": 21,
+        "generic_name": "Insulin (regular)",
+        "category": "Antidiabetic",
+        "drug_class": "Short-acting insulin",
+        "primary_uses": [
+            "Type 1 and 2 diabetes (meal-time control)"
+        ],
+        "mechanism_of_action": "Promotes cellular glucose uptake",
+        "adult_dose_common": "Individualized (units based on glucose)",
+        "common_side_effects": [
+            "Hypoglycemia",
+            "Weight gain"
+        ],
+        "serious_risks": [
+            "Severe hypoglycemia"
+        ],
+        "contraindications": [
+            "Hypoglycemia risk without monitoring"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9150-300"
+    },
+    {
+        "id": 22,
+        "generic_name": "Glimepiride",
+        "category": "Antidiabetic",
+        "drug_class": "Sulfonylurea",
+        "primary_uses": [
+            "Type 2 diabetes mellitus"
+        ],
+        "mechanism_of_action": "Stimulates pancreatic insulin release",
+        "adult_dose_common": "1-4mg once daily",
+        "common_side_effects": [
+            "Hypoglycemia",
+            "Weight gain"
+        ],
+        "serious_risks": [
+            "Severe hypoglycemia"
+        ],
+        "contraindications": [
+            "Type 1 diabetes",
+            "Insulin deficiency"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b940-80"
+    },
+    {
+        "id": 23,
+        "generic_name": "Sitagliptin",
+        "category": "Antidiabetic",
+        "drug_class": "DPP-4 inhibitor",
+        "primary_uses": [
+            "Type 2 diabetes mellitus"
+        ],
+        "mechanism_of_action": "Inhibits DPP-4 increasing incretin levels",
+        "adult_dose_common": "100mg once daily",
+        "common_side_effects": [
+            "Headache",
+            "Nasopharyngitis"
+        ],
+        "serious_risks": [
+            "Pancreatitis (rare)"
+        ],
+        "contraindications": [
+            "Type 1 diabetes"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9150-300"
+    },
+    {
+        "id": 24,
+        "generic_name": "Amlodipine",
+        "category": "Antihypertensive",
+        "drug_class": "Calcium channel blocker",
+        "primary_uses": [
+            "Hypertension",
+            "Chronic stable angina"
+        ],
+        "mechanism_of_action": "Inhibits L-type calcium channels in vascular smooth muscle",
+        "adult_dose_common": "5-10mg once daily",
+        "common_side_effects": [
+            "Peripheral edema",
+            "Flushing"
+        ],
+        "serious_risks": [
+            "Hypotension"
+        ],
+        "contraindications": [
+            "Severe hypotension"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b915-35"
+    },
+    {
+        "id": 25,
+        "generic_name": "Losartan",
+        "category": "Antihypertensive",
+        "drug_class": "ARB",
+        "primary_uses": [
+            "Hypertension",
+            "Diabetic nephropathy"
+        ],
+        "mechanism_of_action": "Blocks angiotensin II type 1 receptors",
+        "adult_dose_common": "50mg once daily",
+        "common_side_effects": [
+            "Dizziness",
+            "Fatigue"
+        ],
+        "serious_risks": [
+            "Hyperkalemia"
+        ],
+        "contraindications": [
+            "Pregnancy"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b950-120"
+    },
+    {
+        "id": 26,
+        "generic_name": "Ramipril",
+        "category": "Antihypertensive",
+        "drug_class": "ACE inhibitor",
+        "primary_uses": [
+            "Hypertension",
+            "Heart failure"
+        ],
+        "mechanism_of_action": "Inhibits angiotensin converting enzyme reducing angiotensin II",
+        "adult_dose_common": "2.5-5mg once daily (titrate)",
+        "common_side_effects": [
+            "Dry cough",
+            "Dizziness"
+        ],
+        "serious_risks": [
+            "Angioedema",
+            "Hyperkalemia"
+        ],
+        "contraindications": [
+            "Pregnancy",
+            "History of angioedema"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b980-180"
+    },
+    {
+        "id": 27,
+        "generic_name": "Atenolol",
+        "category": "Antihypertensive",
+        "drug_class": "Beta blocker",
+        "primary_uses": [
+            "Hypertension",
+            "Angina"
+        ],
+        "mechanism_of_action": "Selective beta-1 adrenergic blockade",
+        "adult_dose_common": "25-100mg once daily",
+        "common_side_effects": [
+            "Bradycardia",
+            "Fatigue"
+        ],
+        "serious_risks": [
+            "Heart block",
+            "Bronchospasm in reactive airways"
+        ],
+        "contraindications": [
+            "Severe bradycardia",
+            "Uncontrolled asthma"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b950-120"
+    },
+    {
+        "id": 28,
+        "generic_name": "Propranolol",
+        "category": "Cardiac/Anxiolytic",
+        "drug_class": "Non-selective beta blocker",
+        "primary_uses": [
+            "Hypertension",
+            "Performance anxiety",
+            "Migraine prophylaxis"
+        ],
+        "mechanism_of_action": "Non-selective beta adrenergic blockade",
+        "adult_dose_common": "40mg twice daily (varies by use)",
+        "common_side_effects": [
+            "Fatigue",
+            "Cold extremities"
+        ],
+        "serious_risks": [
+            "Bronchospasm",
+            "Bradycardia"
+        ],
+        "contraindications": [
+            "Asthma",
+            "Heart block"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b960-140"
+    },
+    {
+        "id": 29,
+        "generic_name": "Furosemide",
+        "category": "Diuretic",
+        "drug_class": "Loop diuretic",
+        "primary_uses": [
+            "Edema",
+            "Heart failure",
+            "Hypertension"
+        ],
+        "mechanism_of_action": "Inhibits Na-K-2Cl transporter in thick ascending limb",
+        "adult_dose_common": "20-80mg once or twice daily",
+        "common_side_effects": [
+            "Increased urination",
+            "Dizziness"
+        ],
+        "serious_risks": [
+            "Electrolyte imbalance",
+            "Dehydration"
+        ],
+        "contraindications": [
+            "Severe dehydration"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b930-80"
+    },
+    {
+        "id": 30,
+        "generic_name": "Hydrochlorothiazide",
+        "category": "Diuretic",
+        "drug_class": "Thiazide diuretic",
+        "primary_uses": [
+            "Hypertension",
+            "Edema"
+        ],
+        "mechanism_of_action": "Inhibits Na-Cl transporter in distal tubule",
+        "adult_dose_common": "12.5-25mg once daily",
+        "common_side_effects": [
+            "Dizziness",
+            "Increased urination"
+        ],
+        "serious_risks": [
+            "Hypokalemia",
+            "Hyperuricemia"
+        ],
+        "contraindications": [
+            "Anuria",
+            "Severe renal disease"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b920-50"
+    },
+    {
+        "id": 31,
+        "generic_name": "Spironolactone",
+        "category": "Diuretic",
+        "drug_class": "Potassium-sparing diuretic",
+        "primary_uses": [
+            "Heart failure",
+            "Ascites",
+            "Hypertension"
+        ],
+        "mechanism_of_action": "Aldosterone receptor antagonist",
+        "adult_dose_common": "25-50mg once daily",
+        "common_side_effects": [
+            "Hyperkalemia",
+            "Gynecomastia (male)"
+        ],
+        "serious_risks": [
+            "Severe hyperkalemia"
+        ],
+        "contraindications": [
+            "Hyperkalemia",
+            "Severe renal impairment"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b970-150"
+    },
+    {
+        "id": 32,
+        "generic_name": "Atorvastatin",
+        "category": "Lipid-lowering",
+        "drug_class": "Statin",
+        "primary_uses": [
+            "Hyperlipidemia",
+            "Cardiovascular risk reduction"
+        ],
+        "mechanism_of_action": "Inhibits HMG-CoA reductase",
+        "adult_dose_common": "10-40mg once daily",
+        "common_side_effects": [
+            "Muscle pain",
+            "GI discomfort"
+        ],
+        "serious_risks": [
+            "Myopathy",
+            "Liver enzyme elevation"
+        ],
+        "contraindications": [
+            "Active liver disease",
+            "Pregnancy"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b940-100"
+    },
+    {
+        "id": 33,
+        "generic_name": "Rosuvastatin",
+        "category": "Lipid-lowering",
+        "drug_class": "Statin",
+        "primary_uses": [
+            "Hyperlipidemia"
+        ],
+        "mechanism_of_action": "Inhibits HMG-CoA reductase",
+        "adult_dose_common": "5-20mg once daily",
+        "common_side_effects": [
+            "Muscle pain"
+        ],
+        "serious_risks": [
+            "Myopathy",
+            "Liver injury"
+        ],
+        "contraindications": [
+            "Active liver disease",
+            "Pregnancy"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b950-120"
+    },
+    {
+        "id": 34,
+        "generic_name": "Clopidogrel",
+        "category": "Antiplatelet",
+        "drug_class": "P2Y12 inhibitor",
+        "primary_uses": [
+            "Prevent thrombotic events after MI/stent"
+        ],
+        "mechanism_of_action": "Inhibits ADP-mediated platelet activation",
+        "adult_dose_common": "75mg once daily",
+        "common_side_effects": [
+            "Bleeding",
+            "Bruising"
+        ],
+        "serious_risks": [
+            "Severe bleeding"
+        ],
+        "contraindications": [
+            "Active bleeding"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b980-160"
+    },
+    {
+        "id": 35,
+        "generic_name": "Nitroglycerin",
+        "category": "Cardiac",
+        "drug_class": "Nitrate",
+        "primary_uses": [
+            "Acute angina relief"
+        ],
+        "mechanism_of_action": "Vasodilation via nitric oxide donor",
+        "adult_dose_common": "0.3-0.4mg sublingual every 5 minutes as needed (max 3 doses)",
+        "common_side_effects": [
+            "Headache",
+            "Flushing"
+        ],
+        "serious_risks": [
+            "Severe hypotension"
+        ],
+        "contraindications": [
+            "Concurrent PDE5 inhibitor use",
+            "Severe hypotension"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9100-250"
+    },
+    {
+        "id": 36,
+        "generic_name": "Digoxin",
+        "category": "Cardiac",
+        "drug_class": "Cardiac glycoside",
+        "primary_uses": [
+            "Heart failure",
+            "Atrial fibrillation"
+        ],
+        "mechanism_of_action": "Inhibits Na+/K+ ATPase increasing cardiac contractility",
+        "adult_dose_common": "0.125-0.25mg once daily",
+        "common_side_effects": [
+            "Nausea",
+            "Visual disturbances"
+        ],
+        "serious_risks": [
+            "Arrhythmias",
+            "Digoxin toxicity"
+        ],
+        "contraindications": [
+            "Ventricular fibrillation"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b960-140"
+    },
+    {
+        "id": 37,
+        "generic_name": "Salbutamol",
+        "category": "Asthma",
+        "drug_class": "Beta2 agonist",
+        "primary_uses": [
+            "Acute asthma relief",
+            "Bronchospasm"
+        ],
+        "mechanism_of_action": "Relaxes bronchial smooth muscle via beta2 stimulation",
+        "adult_dose_common": "1-2 inhalations every 4-6 hours as needed",
+        "common_side_effects": [
+            "Tremor",
+            "Palpitations"
+        ],
+        "serious_risks": [
+            "Severe tachycardia"
+        ],
+        "contraindications": [
+            "Severe cardiac arrhythmia"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9100-250"
+    },
+    {
+        "id": 38,
+        "generic_name": "Budesonide",
+        "category": "Asthma",
+        "drug_class": "Inhaled corticosteroid",
+        "primary_uses": [
+            "Asthma maintenance",
+            "Allergic rhinitis"
+        ],
+        "mechanism_of_action": "Reduces airway inflammation",
+        "adult_dose_common": "200-400mcg twice daily (inhaled)",
+        "common_side_effects": [
+            "Oral thrush",
+            "Hoarseness"
+        ],
+        "serious_risks": [
+            "Adrenal suppression (high dose)"
+        ],
+        "contraindications": [
+            "Untreated systemic infection"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9300-700"
+    },
+    {
+        "id": 39,
+        "generic_name": "Montelukast",
+        "category": "Asthma",
+        "drug_class": "Leukotriene receptor antagonist",
+        "primary_uses": [
+            "Asthma maintenance",
+            "Allergic rhinitis"
+        ],
+        "mechanism_of_action": "Blocks leukotriene receptors reducing inflammation",
+        "adult_dose_common": "10mg once daily",
+        "common_side_effects": [
+            "Headache",
+            "Abdominal pain"
+        ],
+        "serious_risks": [
+            "Mood changes (rare)"
+        ],
+        "contraindications": [
+            "Hypersensitivity"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b980-140"
+    },
+    {
+        "id": 40,
+        "generic_name": "Cetirizine",
+        "category": "Antihistamine",
+        "drug_class": "H1 receptor blocker",
+        "primary_uses": [
+            "Allergic rhinitis",
+            "Urticaria"
+        ],
+        "mechanism_of_action": "Blocks peripheral H1 receptors",
+        "adult_dose_common": "10mg once daily",
+        "common_side_effects": [
+            "Drowsiness",
+            "Dry mouth"
+        ],
+        "serious_risks": [
+            "Rare hypersensitivity"
+        ],
+        "contraindications": [
+            "Severe renal impairment without adjustment"
+        ],
+        "prescription_required": false,
+        "approx_price": "\u20b915-40"
+    },
+    {
+        "id": 41,
+        "generic_name": "Loratadine",
+        "category": "Antihistamine",
+        "drug_class": "H1 receptor blocker",
+        "primary_uses": [
+            "Allergy",
+            "Urticaria"
+        ],
+        "mechanism_of_action": "Selective H1 receptor antagonist",
+        "adult_dose_common": "10mg once daily",
+        "common_side_effects": [
+            "Headache",
+            "Dry mouth"
+        ],
+        "serious_risks": [
+            "Rare allergic reaction"
+        ],
+        "contraindications": [
+            "Severe liver impairment"
+        ],
+        "prescription_required": false,
+        "approx_price": "\u20b915-40"
+    },
+    {
+        "id": 42,
+        "generic_name": "Chlorpheniramine",
+        "category": "Antihistamine",
+        "drug_class": "First-generation H1 blocker",
+        "primary_uses": [
+            "Allergy",
+            "Common cold symptoms"
+        ],
+        "mechanism_of_action": "Blocks H1 receptors centrally and peripherally",
+        "adult_dose_common": "4mg every 4-6 hours",
+        "common_side_effects": [
+            "Drowsiness",
+            "Dry mouth"
+        ],
+        "serious_risks": [
+            "Anticholinergic toxicity"
+        ],
+        "contraindications": [
+            "Glaucoma",
+            "Prostatic hypertrophy"
+        ],
+        "prescription_required": false,
+        "approx_price": "\u20b910-30"
+    },
+    {
+        "id": 43,
+        "generic_name": "Omeprazole",
+        "category": "Gastrointestinal",
+        "drug_class": "Proton pump inhibitor",
+        "primary_uses": [
+            "GERD",
+            "Peptic ulcer"
+        ],
+        "mechanism_of_action": "Inhibits gastric H+/K+ ATPase",
+        "adult_dose_common": "20mg once daily",
+        "common_side_effects": [
+            "Headache",
+            "Abdominal pain"
+        ],
+        "serious_risks": [
+            "Vitamin B12 deficiency (long term)"
+        ],
+        "contraindications": [
+            "Hypersensitivity"
+        ],
+        "prescription_required": false,
+        "approx_price": "\u20b925-60"
+    },
+    {
+        "id": 44,
+        "generic_name": "Pantoprazole",
+        "category": "Gastrointestinal",
+        "drug_class": "Proton pump inhibitor",
+        "primary_uses": [
+            "GERD",
+            "Gastritis"
+        ],
+        "mechanism_of_action": "Blocks gastric acid secretion",
+        "adult_dose_common": "40mg once daily",
+        "common_side_effects": [
+            "Headache",
+            "Diarrhea"
+        ],
+        "serious_risks": [
+            "Low magnesium (long term)"
+        ],
+        "contraindications": [
+            "Hypersensitivity"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b950-120"
+    },
+    {
+        "id": 45,
+        "generic_name": "Ondansetron",
+        "category": "Antiemetic",
+        "drug_class": "5-HT3 receptor antagonist",
+        "primary_uses": [
+            "Nausea",
+            "Vomiting"
+        ],
+        "mechanism_of_action": "Blocks serotonin receptors in CNS and gut",
+        "adult_dose_common": "4-8mg as needed",
+        "common_side_effects": [
+            "Constipation",
+            "Headache"
+        ],
+        "serious_risks": [
+            "QT prolongation"
+        ],
+        "contraindications": [
+            "Long QT syndrome"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b980-150"
+    },
+    {
+        "id": 46,
+        "generic_name": "Loperamide",
+        "category": "Gastrointestinal",
+        "drug_class": "Peripheral opioid agonist",
+        "primary_uses": [
+            "Acute diarrhea"
+        ],
+        "mechanism_of_action": "Slows intestinal motility",
+        "adult_dose_common": "2mg after each loose stool (max 8mg/day OTC)",
+        "common_side_effects": [
+            "Constipation",
+            "Abdominal cramps"
+        ],
+        "serious_risks": [
+            "Cardiac arrhythmia (high dose)"
+        ],
+        "contraindications": [
+            "Acute dysentery",
+            "Severe colitis"
+        ],
+        "prescription_required": false,
+        "approx_price": "\u20b920-50"
+    },
+    {
+        "id": 47,
+        "generic_name": "Domperidone",
+        "category": "Gastrointestinal",
+        "drug_class": "D2 receptor antagonist",
+        "primary_uses": [
+            "Nausea",
+            "Gastroparesis"
+        ],
+        "mechanism_of_action": "Enhances gastric motility",
+        "adult_dose_common": "10mg three times daily",
+        "common_side_effects": [
+            "Dry mouth",
+            "Headache"
+        ],
+        "serious_risks": [
+            "QT prolongation"
+        ],
+        "contraindications": [
+            "Cardiac arrhythmia"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b915-50"
+    },
+    {
+        "id": 48,
+        "generic_name": "Sertraline",
+        "category": "Psychiatric",
+        "drug_class": "SSRI",
+        "primary_uses": [
+            "Depression",
+            "Anxiety disorders"
+        ],
+        "mechanism_of_action": "Inhibits serotonin reuptake",
+        "adult_dose_common": "50mg once daily",
+        "common_side_effects": [
+            "Nausea",
+            "Insomnia"
+        ],
+        "serious_risks": [
+            "Suicidal ideation (early treatment)"
+        ],
+        "contraindications": [
+            "MAOI use"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9150-300"
+    },
+    {
+        "id": 49,
+        "generic_name": "Fluoxetine",
+        "category": "Psychiatric",
+        "drug_class": "SSRI",
+        "primary_uses": [
+            "Depression",
+            "OCD"
+        ],
+        "mechanism_of_action": "Blocks serotonin reuptake",
+        "adult_dose_common": "20mg once daily",
+        "common_side_effects": [
+            "Insomnia",
+            "Nausea"
+        ],
+        "serious_risks": [
+            "Serotonin syndrome"
+        ],
+        "contraindications": [
+            "MAOI use"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b940-90"
+    },
+    {
+        "id": 50,
+        "generic_name": "Escitalopram",
+        "category": "Psychiatric",
+        "drug_class": "SSRI",
+        "primary_uses": [
+            "Anxiety",
+            "Depression"
+        ],
+        "mechanism_of_action": "Selective serotonin reuptake inhibition",
+        "adult_dose_common": "10mg once daily",
+        "common_side_effects": [
+            "Nausea",
+            "Fatigue"
+        ],
+        "serious_risks": [
+            "QT prolongation"
+        ],
+        "contraindications": [
+            "MAOI use"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b980-180"
+    },
+    {
+        "id": 51,
+        "generic_name": "Amitriptyline",
+        "category": "Psychiatric",
+        "drug_class": "Tricyclic antidepressant",
+        "primary_uses": [
+            "Depression",
+            "Neuropathic pain"
+        ],
+        "mechanism_of_action": "Inhibits serotonin and norepinephrine reuptake",
+        "adult_dose_common": "25-75mg at night",
+        "common_side_effects": [
+            "Drowsiness",
+            "Dry mouth"
+        ],
+        "serious_risks": [
+            "Cardiac arrhythmia"
+        ],
+        "contraindications": [
+            "Recent MI"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b940-100"
+    },
+    {
+        "id": 52,
+        "generic_name": "Alprazolam",
+        "category": "Psychiatric",
+        "drug_class": "Benzodiazepine",
+        "primary_uses": [
+            "Anxiety",
+            "Panic disorder"
+        ],
+        "mechanism_of_action": "Enhances GABA activity",
+        "adult_dose_common": "0.25-0.5mg 2-3 times daily",
+        "common_side_effects": [
+            "Drowsiness",
+            "Dizziness"
+        ],
+        "serious_risks": [
+            "Dependence",
+            "Respiratory depression"
+        ],
+        "contraindications": [
+            "Severe respiratory disease"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b915-50"
+    },
+    {
+        "id": 53,
+        "generic_name": "Diazepam",
+        "category": "Psychiatric",
+        "drug_class": "Benzodiazepine",
+        "primary_uses": [
+            "Anxiety",
+            "Seizures",
+            "Muscle spasm"
+        ],
+        "mechanism_of_action": "Potentiates GABA activity",
+        "adult_dose_common": "5-10mg 2-4 times daily",
+        "common_side_effects": [
+            "Drowsiness",
+            "Fatigue"
+        ],
+        "serious_risks": [
+            "Respiratory depression",
+            "Dependence"
+        ],
+        "contraindications": [
+            "Severe respiratory insufficiency"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b915-50"
+    },
+    {
+        "id": 54,
+        "generic_name": "Clonazepam",
+        "category": "Psychiatric",
+        "drug_class": "Benzodiazepine",
+        "primary_uses": [
+            "Seizures",
+            "Panic disorder"
+        ],
+        "mechanism_of_action": "Enhances GABA neurotransmission",
+        "adult_dose_common": "0.5-1mg twice daily",
+        "common_side_effects": [
+            "Drowsiness",
+            "Coordination problems"
+        ],
+        "serious_risks": [
+            "Dependence"
+        ],
+        "contraindications": [
+            "Severe liver disease"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b920-60"
+    },
+    {
+        "id": 55,
+        "generic_name": "Levetiracetam",
+        "category": "Neurology",
+        "drug_class": "Antiepileptic",
+        "primary_uses": [
+            "Seizure disorders"
+        ],
+        "mechanism_of_action": "Modulates synaptic neurotransmitter release via SV2A binding",
+        "adult_dose_common": "500mg twice daily",
+        "common_side_effects": [
+            "Dizziness",
+            "Fatigue"
+        ],
+        "serious_risks": [
+            "Mood changes"
+        ],
+        "contraindications": [
+            "Hypersensitivity"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9200-400"
+    },
+    {
+        "id": 56,
+        "generic_name": "Valproate",
+        "category": "Neurology",
+        "drug_class": "Antiepileptic",
+        "primary_uses": [
+            "Seizures",
+            "Bipolar disorder"
+        ],
+        "mechanism_of_action": "Increases GABA levels",
+        "adult_dose_common": "500-1000mg daily",
+        "common_side_effects": [
+            "Weight gain",
+            "Hair loss"
+        ],
+        "serious_risks": [
+            "Liver toxicity",
+            "Teratogenicity"
+        ],
+        "contraindications": [
+            "Pregnancy",
+            "Liver disease"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b950-120"
+    },
+    {
+        "id": 57,
+        "generic_name": "Carbamazepine",
+        "category": "Neurology",
+        "drug_class": "Antiepileptic",
+        "primary_uses": [
+            "Seizures",
+            "Trigeminal neuralgia"
+        ],
+        "mechanism_of_action": "Blocks sodium channels",
+        "adult_dose_common": "200-400mg twice daily",
+        "common_side_effects": [
+            "Dizziness",
+            "Nausea"
+        ],
+        "serious_risks": [
+            "Aplastic anemia",
+            "Severe rash"
+        ],
+        "contraindications": [
+            "Bone marrow suppression"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b950-120"
+    },
+    {
+        "id": 58,
+        "generic_name": "Gabapentin",
+        "category": "Neurology",
+        "drug_class": "Anticonvulsant",
+        "primary_uses": [
+            "Neuropathic pain",
+            "Seizures"
+        ],
+        "mechanism_of_action": "Modulates calcium channels reducing excitatory neurotransmitters",
+        "adult_dose_common": "300mg three times daily",
+        "common_side_effects": [
+            "Drowsiness",
+            "Dizziness"
+        ],
+        "serious_risks": [
+            "Respiratory depression (with opioids)"
+        ],
+        "contraindications": [
+            "Severe respiratory disease"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b980-180"
+    },
+    {
+        "id": 59,
+        "generic_name": "Hydrocortisone",
+        "category": "Steroid",
+        "drug_class": "Corticosteroid",
+        "primary_uses": [
+            "Allergic reactions",
+            "Inflammation"
+        ],
+        "mechanism_of_action": "Suppresses inflammatory and immune response",
+        "adult_dose_common": "Variable depending on condition",
+        "common_side_effects": [
+            "Weight gain",
+            "Mood changes"
+        ],
+        "serious_risks": [
+            "Adrenal suppression"
+        ],
+        "contraindications": [
+            "Untreated systemic fungal infection"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b930-80"
+    },
+    {
+        "id": 60,
+        "generic_name": "Prednisone",
+        "category": "Steroid",
+        "drug_class": "Corticosteroid",
+        "primary_uses": [
+            "Autoimmune disorders",
+            "Asthma exacerbation"
+        ],
+        "mechanism_of_action": "Suppresses immune system and inflammation",
+        "adult_dose_common": "5-60mg daily depending on condition",
+        "common_side_effects": [
+            "Increased appetite",
+            "Insomnia"
+        ],
+        "serious_risks": [
+            "Immunosuppression",
+            "Adrenal suppression"
+        ],
+        "contraindications": [
+            "Untreated systemic infection"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b940-100"
+    },
+    {
+        "id": 61,
+        "generic_name": "Dexamethasone",
+        "category": "Steroid",
+        "drug_class": "Corticosteroid",
+        "primary_uses": [
+            "Severe inflammation",
+            "Allergic reactions",
+            "Cerebral edema"
+        ],
+        "mechanism_of_action": "Suppresses inflammatory gene expression",
+        "adult_dose_common": "0.5-10mg daily depending on condition",
+        "common_side_effects": [
+            "Hyperglycemia",
+            "Insomnia"
+        ],
+        "serious_risks": [
+            "Immunosuppression",
+            "Adrenal suppression"
+        ],
+        "contraindications": [
+            "Systemic fungal infections"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b940-120"
+    },
+    {
+        "id": 62,
+        "generic_name": "Levothyroxine",
+        "category": "Endocrine",
+        "drug_class": "Thyroid hormone (T4)",
+        "primary_uses": [
+            "Hypothyroidism"
+        ],
+        "mechanism_of_action": "Replaces deficient thyroid hormone",
+        "adult_dose_common": "25-100mcg once daily (empty stomach)",
+        "common_side_effects": [
+            "Palpitations",
+            "Nervousness"
+        ],
+        "serious_risks": [
+            "Thyrotoxicosis if overdosed"
+        ],
+        "contraindications": [
+            "Untreated adrenal insufficiency"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b930-80"
+    },
+    {
+        "id": 63,
+        "generic_name": "Carbimazole",
+        "category": "Endocrine",
+        "drug_class": "Antithyroid agent",
+        "primary_uses": [
+            "Hyperthyroidism"
+        ],
+        "mechanism_of_action": "Inhibits thyroid hormone synthesis",
+        "adult_dose_common": "5-20mg daily",
+        "common_side_effects": [
+            "Rash",
+            "GI upset"
+        ],
+        "serious_risks": [
+            "Agranulocytosis"
+        ],
+        "contraindications": [
+            "Severe liver disease"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b925-70"
+    },
+    {
+        "id": 64,
+        "generic_name": "Vitamin D3 (Cholecalciferol)",
+        "category": "Vitamin",
+        "drug_class": "Fat-soluble vitamin",
+        "primary_uses": [
+            "Vitamin D deficiency",
+            "Bone health"
+        ],
+        "mechanism_of_action": "Enhances calcium absorption in intestine",
+        "adult_dose_common": "800-2000 IU daily",
+        "common_side_effects": [
+            "Nausea (high dose)"
+        ],
+        "serious_risks": [
+            "Hypercalcemia"
+        ],
+        "contraindications": [
+            "Hypercalcemia"
+        ],
+        "prescription_required": false,
+        "approx_price": "\u20b915-40"
+    },
+    {
+        "id": 65,
+        "generic_name": "Vitamin B12 (Cyanocobalamin)",
+        "category": "Vitamin",
+        "drug_class": "Water-soluble vitamin",
+        "primary_uses": [
+            "Megaloblastic anemia",
+            "B12 deficiency"
+        ],
+        "mechanism_of_action": "Essential for DNA synthesis and RBC formation",
+        "adult_dose_common": "500-1000mcg daily or weekly injection",
+        "common_side_effects": [
+            "Mild diarrhea"
+        ],
+        "serious_risks": [
+            "Rare hypersensitivity"
+        ],
+        "contraindications": [
+            "Hypersensitivity"
+        ],
+        "prescription_required": false,
+        "approx_price": "\u20b930-80"
+    },
+    {
+        "id": 66,
+        "generic_name": "Folic Acid",
+        "category": "Vitamin",
+        "drug_class": "Water-soluble vitamin",
+        "primary_uses": [
+            "Folate deficiency",
+            "Pregnancy supplementation"
+        ],
+        "mechanism_of_action": "Required for DNA synthesis",
+        "adult_dose_common": "0.4-5mg daily",
+        "common_side_effects": [
+            "Rare nausea"
+        ],
+        "serious_risks": [
+            "May mask B12 deficiency"
+        ],
+        "contraindications": [
+            "Untreated B12 deficiency"
+        ],
+        "prescription_required": false,
+        "approx_price": "\u20b910-30"
+    },
+    {
+        "id": 67,
+        "generic_name": "Iron (Ferrous sulfate)",
+        "category": "Hematology",
+        "drug_class": "Iron supplement",
+        "primary_uses": [
+            "Iron deficiency anemia"
+        ],
+        "mechanism_of_action": "Replaces iron for hemoglobin synthesis",
+        "adult_dose_common": "325mg once or twice daily",
+        "common_side_effects": [
+            "Constipation",
+            "Dark stools"
+        ],
+        "serious_risks": [
+            "Iron toxicity (overdose)"
+        ],
+        "contraindications": [
+            "Hemochromatosis"
+        ],
+        "prescription_required": false,
+        "approx_price": "\u20b915-40"
+    },
+    {
+        "id": 68,
+        "generic_name": "Calcium carbonate",
+        "category": "Supplement",
+        "drug_class": "Mineral supplement",
+        "primary_uses": [
+            "Calcium deficiency",
+            "Osteoporosis prevention"
+        ],
+        "mechanism_of_action": "Provides elemental calcium",
+        "adult_dose_common": "500-1000mg daily",
+        "common_side_effects": [
+            "Constipation"
+        ],
+        "serious_risks": [
+            "Hypercalcemia"
+        ],
+        "contraindications": [
+            "Hypercalcemia",
+            "Kidney stones"
+        ],
+        "prescription_required": false,
+        "approx_price": "\u20b920-60"
+    },
+    {
+        "id": 69,
+        "generic_name": "Heparin",
+        "category": "Anticoagulant",
+        "drug_class": "Indirect thrombin inhibitor",
+        "primary_uses": [
+            "Prevention of blood clots",
+            "DVT",
+            "PE"
+        ],
+        "mechanism_of_action": "Enhances antithrombin III activity",
+        "adult_dose_common": "IV/SC individualized dosing",
+        "common_side_effects": [
+            "Bleeding",
+            "Bruising"
+        ],
+        "serious_risks": [
+            "Heparin-induced thrombocytopenia"
+        ],
+        "contraindications": [
+            "Active bleeding"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b990-250"
+    },
+    {
+        "id": 70,
+        "generic_name": "Warfarin",
+        "category": "Anticoagulant",
+        "drug_class": "Vitamin K antagonist",
+        "primary_uses": [
+            "Prevention of stroke",
+            "DVT",
+            "PE"
+        ],
+        "mechanism_of_action": "Inhibits vitamin K-dependent clotting factors",
+        "adult_dose_common": "Individualized (INR monitored)",
+        "common_side_effects": [
+            "Bleeding"
+        ],
+        "serious_risks": [
+            "Severe hemorrhage"
+        ],
+        "contraindications": [
+            "Pregnancy",
+            "Active bleeding"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b940-100"
+    },
+    {
+        "id": 71,
+        "generic_name": "Apixaban",
+        "category": "Anticoagulant",
+        "drug_class": "Factor Xa inhibitor",
+        "primary_uses": [
+            "Atrial fibrillation",
+            "DVT",
+            "PE"
+        ],
+        "mechanism_of_action": "Direct inhibition of factor Xa",
+        "adult_dose_common": "5mg twice daily",
+        "common_side_effects": [
+            "Bleeding"
+        ],
+        "serious_risks": [
+            "Major bleeding"
+        ],
+        "contraindications": [
+            "Active bleeding"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9600-900"
+    },
+    {
+        "id": 72,
+        "generic_name": "Rivaroxaban",
+        "category": "Anticoagulant",
+        "drug_class": "Factor Xa inhibitor",
+        "primary_uses": [
+            "DVT",
+            "PE",
+            "Stroke prevention"
+        ],
+        "mechanism_of_action": "Direct factor Xa inhibition",
+        "adult_dose_common": "10-20mg once daily",
+        "common_side_effects": [
+            "Bleeding"
+        ],
+        "serious_risks": [
+            "Major hemorrhage"
+        ],
+        "contraindications": [
+            "Active bleeding"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9500-800"
+    },
+    {
+        "id": 73,
+        "generic_name": "Tamsulosin",
+        "category": "Urology",
+        "drug_class": "Alpha-1 blocker",
+        "primary_uses": [
+            "Benign prostatic hyperplasia"
+        ],
+        "mechanism_of_action": "Relaxes prostate and bladder neck muscles",
+        "adult_dose_common": "0.4mg once daily",
+        "common_side_effects": [
+            "Dizziness",
+            "Ejaculatory dysfunction"
+        ],
+        "serious_risks": [
+            "Severe hypotension"
+        ],
+        "contraindications": [
+            "Orthostatic hypotension"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b980-160"
+    },
+    {
+        "id": 74,
+        "generic_name": "Sildenafil",
+        "category": "Urology",
+        "drug_class": "PDE5 inhibitor",
+        "primary_uses": [
+            "Erectile dysfunction",
+            "Pulmonary hypertension"
+        ],
+        "mechanism_of_action": "Enhances nitric oxide-mediated vasodilation",
+        "adult_dose_common": "25-100mg as needed",
+        "common_side_effects": [
+            "Headache",
+            "Flushing"
+        ],
+        "serious_risks": [
+            "Severe hypotension"
+        ],
+        "contraindications": [
+            "Concurrent nitrate therapy"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9300-600"
+    },
+    {
+        "id": 75,
+        "generic_name": "Finasteride",
+        "category": "Urology",
+        "drug_class": "5-alpha reductase inhibitor",
+        "primary_uses": [
+            "BPH",
+            "Male pattern baldness"
+        ],
+        "mechanism_of_action": "Reduces conversion of testosterone to DHT",
+        "adult_dose_common": "1-5mg daily",
+        "common_side_effects": [
+            "Reduced libido"
+        ],
+        "serious_risks": [
+            "Teratogenicity (fetus exposure)"
+        ],
+        "contraindications": [
+            "Pregnancy exposure"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9150-300"
+    },
+    {
+        "id": 76,
+        "generic_name": "Metoclopramide",
+        "category": "Gastrointestinal",
+        "drug_class": "D2 receptor antagonist",
+        "primary_uses": [
+            "Nausea",
+            "Gastroparesis"
+        ],
+        "mechanism_of_action": "Enhances gastric motility",
+        "adult_dose_common": "10mg three times daily",
+        "common_side_effects": [
+            "Drowsiness",
+            "Restlessness"
+        ],
+        "serious_risks": [
+            "Tardive dyskinesia"
+        ],
+        "contraindications": [
+            "Epilepsy",
+            "GI obstruction"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b915-40"
+    },
+    {
+        "id": 77,
+        "generic_name": "Amoxicillin-clavulanate",
+        "category": "Antibiotic",
+        "drug_class": "Penicillin + beta-lactamase inhibitor",
+        "primary_uses": [
+            "Respiratory infections",
+            "Skin infections"
+        ],
+        "mechanism_of_action": "Inhibits bacterial cell wall and beta-lactamase enzyme",
+        "adult_dose_common": "625mg three times daily",
+        "common_side_effects": [
+            "Diarrhea"
+        ],
+        "serious_risks": [
+            "Allergic reaction"
+        ],
+        "contraindications": [
+            "Penicillin allergy"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9150-300"
+    },
+    {
+        "id": 78,
+        "generic_name": "Linezolid",
+        "category": "Antibiotic",
+        "drug_class": "Oxazolidinone",
+        "primary_uses": [
+            "Resistant gram-positive infections"
+        ],
+        "mechanism_of_action": "Inhibits bacterial protein synthesis (50S)",
+        "adult_dose_common": "600mg twice daily",
+        "common_side_effects": [
+            "Headache",
+            "Nausea"
+        ],
+        "serious_risks": [
+            "Thrombocytopenia",
+            "Serotonin syndrome"
+        ],
+        "contraindications": [
+            "MAOI use"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9700-1200"
+    },
+    {
+        "id": 79,
+        "generic_name": "Meropenem",
+        "category": "Antibiotic",
+        "drug_class": "Carbapenem",
+        "primary_uses": [
+            "Severe hospital-acquired infections"
+        ],
+        "mechanism_of_action": "Inhibits bacterial cell wall synthesis",
+        "adult_dose_common": "1g IV every 8 hours",
+        "common_side_effects": [
+            "Diarrhea"
+        ],
+        "serious_risks": [
+            "Seizures (rare)"
+        ],
+        "contraindications": [
+            "Carbapenem allergy"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9350-700 per vial"
+    },
+    {
+        "id": 80,
+        "generic_name": "Colchicine",
+        "category": "Rheumatology",
+        "drug_class": "Anti-inflammatory",
+        "primary_uses": [
+            "Acute gout attack"
+        ],
+        "mechanism_of_action": "Inhibits microtubule polymerization reducing inflammation",
+        "adult_dose_common": "0.5-0.6mg 1-2 times daily",
+        "common_side_effects": [
+            "Diarrhea",
+            "Nausea"
+        ],
+        "serious_risks": [
+            "Bone marrow suppression (overdose)"
+        ],
+        "contraindications": [
+            "Severe renal failure"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b960-120"
+    },
+    {
+        "id": 81,
+        "generic_name": "Allopurinol",
+        "category": "Rheumatology",
+        "drug_class": "Xanthine oxidase inhibitor",
+        "primary_uses": [
+            "Chronic gout"
+        ],
+        "mechanism_of_action": "Reduces uric acid production",
+        "adult_dose_common": "100-300mg daily",
+        "common_side_effects": [
+            "Rash"
+        ],
+        "serious_risks": [
+            "Severe hypersensitivity syndrome"
+        ],
+        "contraindications": [
+            "Hypersensitivity"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b940-100"
+    },
+    {
+        "id": 82,
+        "generic_name": "Hydroxychloroquine",
+        "category": "Rheumatology",
+        "drug_class": "DMARD",
+        "primary_uses": [
+            "Rheumatoid arthritis",
+            "Lupus"
+        ],
+        "mechanism_of_action": "Modulates immune response",
+        "adult_dose_common": "200-400mg daily",
+        "common_side_effects": [
+            "GI upset"
+        ],
+        "serious_risks": [
+            "Retinopathy (long term)"
+        ],
+        "contraindications": [
+            "Pre-existing retinal disease"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b930-80"
+    },
+    {
+        "id": 83,
+        "generic_name": "Insulin glargine",
+        "category": "Antidiabetic",
+        "drug_class": "Long-acting insulin",
+        "primary_uses": [
+            "Basal glucose control"
+        ],
+        "mechanism_of_action": "Provides steady insulin release",
+        "adult_dose_common": "Individualized (once daily)",
+        "common_side_effects": [
+            "Hypoglycemia"
+        ],
+        "serious_risks": [
+            "Severe hypoglycemia"
+        ],
+        "contraindications": [
+            "Hypoglycemia"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9800-1500"
+    },
+    {
+        "id": 84,
+        "generic_name": "Insulin lispro",
+        "category": "Antidiabetic",
+        "drug_class": "Rapid-acting insulin",
+        "primary_uses": [
+            "Post-meal glucose control"
+        ],
+        "mechanism_of_action": "Rapid insulin action to reduce blood glucose",
+        "adult_dose_common": "Individualized before meals",
+        "common_side_effects": [
+            "Hypoglycemia"
+        ],
+        "serious_risks": [
+            "Severe hypoglycemia"
+        ],
+        "contraindications": [
+            "Hypoglycemia"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9800-1500"
+    },
+    {
+        "id": 85,
+        "generic_name": "Empagliflozin",
+        "category": "Antidiabetic",
+        "drug_class": "SGLT2 inhibitor",
+        "primary_uses": [
+            "Type 2 diabetes",
+            "Heart failure risk reduction"
+        ],
+        "mechanism_of_action": "Increases urinary glucose excretion",
+        "adult_dose_common": "10mg once daily",
+        "common_side_effects": [
+            "UTI",
+            "Increased urination"
+        ],
+        "serious_risks": [
+            "Diabetic ketoacidosis (rare)"
+        ],
+        "contraindications": [
+            "Type 1 diabetes"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9300-600"
+    },
+    {
+        "id": 86,
+        "generic_name": "Dapagliflozin",
+        "category": "Antidiabetic",
+        "drug_class": "SGLT2 inhibitor",
+        "primary_uses": [
+            "Type 2 diabetes",
+            "Heart failure"
+        ],
+        "mechanism_of_action": "Increases urinary glucose excretion by inhibiting SGLT2",
+        "adult_dose_common": "10mg once daily",
+        "common_side_effects": [
+            "Urinary tract infection",
+            "Increased urination"
+        ],
+        "serious_risks": [
+            "Diabetic ketoacidosis (rare)"
+        ],
+        "contraindications": [
+            "Type 1 diabetes",
+            "Severe renal impairment"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9300-600"
+    },
+    {
+        "id": 87,
+        "generic_name": "Pregabalin",
+        "category": "Neurology",
+        "drug_class": "Anticonvulsant",
+        "primary_uses": [
+            "Neuropathic pain",
+            "Seizures",
+            "Fibromyalgia"
+        ],
+        "mechanism_of_action": "Modulates calcium channels reducing neurotransmitter release",
+        "adult_dose_common": "75-150mg twice daily",
+        "common_side_effects": [
+            "Dizziness",
+            "Drowsiness"
+        ],
+        "serious_risks": [
+            "Dependence",
+            "Respiratory depression (with opioids)"
+        ],
+        "contraindications": [
+            "Severe respiratory disease"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9150-300"
+    },
+    {
+        "id": 88,
+        "generic_name": "Tizanidine",
+        "category": "Muscle Relaxant",
+        "drug_class": "Alpha-2 agonist",
+        "primary_uses": [
+            "Muscle spasm",
+            "Spasticity"
+        ],
+        "mechanism_of_action": "Reduces spasticity by central alpha-2 stimulation",
+        "adult_dose_common": "2-4mg up to three times daily",
+        "common_side_effects": [
+            "Drowsiness",
+            "Dry mouth"
+        ],
+        "serious_risks": [
+            "Severe hypotension"
+        ],
+        "contraindications": [
+            "Severe liver disease"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9100-200"
+    },
+    {
+        "id": 89,
+        "generic_name": "Baclofen",
+        "category": "Muscle Relaxant",
+        "drug_class": "GABA-B agonist",
+        "primary_uses": [
+            "Spasticity",
+            "Muscle stiffness"
+        ],
+        "mechanism_of_action": "Activates GABA-B receptors inhibiting spinal reflexes",
+        "adult_dose_common": "5-20mg three times daily",
+        "common_side_effects": [
+            "Drowsiness",
+            "Weakness"
+        ],
+        "serious_risks": [
+            "Respiratory depression (overdose)"
+        ],
+        "contraindications": [
+            "Severe renal impairment"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b940-90"
+    },
+    {
+        "id": 90,
+        "generic_name": "Mifepristone",
+        "category": "Gynecology",
+        "drug_class": "Progesterone receptor antagonist",
+        "primary_uses": [
+            "Medical abortion",
+            "Cushing syndrome (specific cases)"
+        ],
+        "mechanism_of_action": "Blocks progesterone receptors",
+        "adult_dose_common": "Single supervised dose (protocol-based)",
+        "common_side_effects": [
+            "Nausea",
+            "Abdominal pain"
+        ],
+        "serious_risks": [
+            "Heavy bleeding"
+        ],
+        "contraindications": [
+            "Chronic adrenal failure",
+            "Bleeding disorders"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9250-500 per dose"
+    },
+    {
+        "id": 91,
+        "generic_name": "Ethinyl estradiol",
+        "category": "Hormonal",
+        "drug_class": "Estrogen",
+        "primary_uses": [
+            "Oral contraception",
+            "Hormone therapy"
+        ],
+        "mechanism_of_action": "Suppresses ovulation via hormonal feedback",
+        "adult_dose_common": "As part of daily oral contraceptive",
+        "common_side_effects": [
+            "Nausea",
+            "Breast tenderness"
+        ],
+        "serious_risks": [
+            "Thrombosis"
+        ],
+        "contraindications": [
+            "Clotting disorders",
+            "Smoking >35 years"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9100-300 per pack"
+    },
+    {
+        "id": 92,
+        "generic_name": "Medroxyprogesterone",
+        "category": "Hormonal",
+        "drug_class": "Progestin",
+        "primary_uses": [
+            "Contraception",
+            "Menstrual disorders"
+        ],
+        "mechanism_of_action": "Prevents ovulation and thickens cervical mucus",
+        "adult_dose_common": "150mg IM every 3 months (contraception)",
+        "common_side_effects": [
+            "Weight gain",
+            "Irregular bleeding"
+        ],
+        "serious_risks": [
+            "Bone density loss (long term)"
+        ],
+        "contraindications": [
+            "Breast cancer",
+            "Thromboembolism"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9200-400 per injection"
+    },
+    {
+        "id": 93,
+        "generic_name": "Oxytocin",
+        "category": "Obstetrics",
+        "drug_class": "Hormone",
+        "primary_uses": [
+            "Labor induction",
+            "Postpartum hemorrhage"
+        ],
+        "mechanism_of_action": "Stimulates uterine contractions",
+        "adult_dose_common": "IV infusion (hospital use)",
+        "common_side_effects": [
+            "Uterine cramps"
+        ],
+        "serious_risks": [
+            "Uterine rupture (rare)"
+        ],
+        "contraindications": [
+            "Fetal distress",
+            "Cephalopelvic disproportion"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b960-150 per vial"
+    },
+    {
+        "id": 94,
+        "generic_name": "Adrenaline (Epinephrine)",
+        "category": "Emergency",
+        "drug_class": "Alpha/Beta adrenergic agonist",
+        "primary_uses": [
+            "Anaphylaxis",
+            "Cardiac arrest"
+        ],
+        "mechanism_of_action": "Stimulates alpha and beta receptors increasing heart rate and BP",
+        "adult_dose_common": "0.3-0.5mg IM (anaphylaxis)",
+        "common_side_effects": [
+            "Tachycardia",
+            "Anxiety"
+        ],
+        "serious_risks": [
+            "Arrhythmias"
+        ],
+        "contraindications": [
+            "None in life-threatening emergency"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b950-120 per ampoule"
+    },
+    {
+        "id": 95,
+        "generic_name": "Atropine",
+        "category": "Emergency",
+        "drug_class": "Anticholinergic",
+        "primary_uses": [
+            "Bradycardia",
+            "Organophosphate poisoning"
+        ],
+        "mechanism_of_action": "Blocks muscarinic acetylcholine receptors",
+        "adult_dose_common": "0.5mg IV every 3-5 min as needed",
+        "common_side_effects": [
+            "Dry mouth",
+            "Blurred vision"
+        ],
+        "serious_risks": [
+            "Arrhythmias"
+        ],
+        "contraindications": [
+            "Glaucoma (relative)"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b930-80 per ampoule"
+    },
+    {
+        "id": 96,
+        "generic_name": "Magnesium sulfate",
+        "category": "Emergency",
+        "drug_class": "Electrolyte",
+        "primary_uses": [
+            "Eclampsia",
+            "Severe asthma",
+            "Torsades de pointes"
+        ],
+        "mechanism_of_action": "Stabilizes neuromuscular and cardiac membranes",
+        "adult_dose_common": "IV infusion (protocol based)",
+        "common_side_effects": [
+            "Flushing",
+            "Nausea"
+        ],
+        "serious_risks": [
+            "Respiratory depression (overdose)"
+        ],
+        "contraindications": [
+            "Severe renal failure"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b960-150 per vial"
+    },
+    {
+        "id": 97,
+        "generic_name": "Naloxone",
+        "category": "Emergency",
+        "drug_class": "Opioid antagonist",
+        "primary_uses": [
+            "Opioid overdose reversal"
+        ],
+        "mechanism_of_action": "Displaces opioids from receptors",
+        "adult_dose_common": "0.4-2mg IV/IM/IN",
+        "common_side_effects": [
+            "Withdrawal symptoms"
+        ],
+        "serious_risks": [
+            "Seizures (rare)"
+        ],
+        "contraindications": [
+            "Hypersensitivity"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9200-400 per vial"
+    },
+    {
+        "id": 98,
+        "generic_name": "Activated charcoal",
+        "category": "Toxicology",
+        "drug_class": "Adsorbent",
+        "primary_uses": [
+            "Poisoning (early presentation)"
+        ],
+        "mechanism_of_action": "Adsorbs toxins in GI tract preventing absorption",
+        "adult_dose_common": "Single oral dose (1g/kg typical)",
+        "common_side_effects": [
+            "Constipation",
+            "Black stools"
+        ],
+        "serious_risks": [
+            "Aspiration"
+        ],
+        "contraindications": [
+            "Unprotected airway",
+            "GI obstruction"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b950-150 per pack"
+    },
+    {
+        "id": 99,
+        "generic_name": "Clarithromycin",
+        "category": "Antibiotic",
+        "drug_class": "Macrolide",
+        "primary_uses": [
+            "Respiratory infections",
+            "H. pylori eradication"
+        ],
+        "mechanism_of_action": "Inhibits bacterial protein synthesis (50S)",
+        "adult_dose_common": "500mg twice daily",
+        "common_side_effects": [
+            "Nausea",
+            "Metallic taste"
+        ],
+        "serious_risks": [
+            "QT prolongation"
+        ],
+        "contraindications": [
+            "Severe liver disease"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9150-300"
+    },
+    {
+        "id": 100,
+        "generic_name": "Azathioprine",
+        "category": "Immunosuppressant",
+        "drug_class": "Purine synthesis inhibitor",
+        "primary_uses": [
+            "Autoimmune disorders",
+            "Organ transplant rejection prevention"
+        ],
+        "mechanism_of_action": "Inhibits DNA synthesis in immune cells",
+        "adult_dose_common": "1-3mg/kg daily",
+        "common_side_effects": [
+            "Nausea",
+            "Fatigue"
+        ],
+        "serious_risks": [
+            "Bone marrow suppression",
+            "Infection risk"
+        ],
+        "contraindications": [
+            "Severe infection",
+            "Pregnancy (relative)"
+        ],
+        "prescription_required": true,
+        "approx_price": "\u20b9180-400"
+    }
+]
